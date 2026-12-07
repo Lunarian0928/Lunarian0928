@@ -129,7 +129,7 @@ AI 모델을 실제 서비스 기능으로 연결하는 일을 주로 해 왔습
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-담당: 서버 (2025.02 ~ 2026.06, 서버 저장소 커밋 135건 중 131건 작성). Android 앱은 팀원 담당
+담당: 서버 (2024.09 ~ 2025.12, 서버 저장소 커밋 135건 중 131건 작성). Android 앱은 팀원 담당
 
 #### 서비스 기능
 - 일반 좌표 계산의 정확도 한계로, Hibernate Spatial + JTS 공간 인덱스를 도입하여 진료과·요일·운영시간·거리 복합 필터 검색 구현
