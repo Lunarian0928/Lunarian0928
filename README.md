@@ -148,7 +148,7 @@ AI 모델을 실제 서비스 기능으로 연결하는 일을 주로 해 왔습
 | 프로젝트 | 내용 | 저장소 |
 |---|---|---|
 | 칼로리 소모량 예측 | 생리학 공식을 기준선으로 두고 잔차만 트리 모델이 학습하는 구조 설계, Optuna 최적화와 RidgeCV 스태킹 적용 | [calories-burned-prediction](https://github.com/Lunarian0928/calories-burned-prediction) |
-| 투표 여부 예측 | 심리 문항 간 교차 비율 235개 파생 변수 생성, 트리 모델과 신경망 35개의 이종 앙상블로 AUC 0.7814 달성 | [psychological-voting-prediction](https://github.com/Lunarian0928/psychological-voting-prediction) |
+| 투표 여부 예측 | 심리 문항 간 교차 비율 235개 파생 변수 생성, 트리 5종, 신경망, TabNet 스태킹으로 대회 AUC 0.7797. 다중 신경망을 결합한 팀 최종 제출은 0.7814 | [psychological-voting-prediction](https://github.com/Lunarian0928/psychological-voting-prediction) |
 | 건강검진 데이터 분석 | 단측 검정(p<0.05)으로 흡연과 동맥경화 지수의 상관관계 검증, 위험군별 차이 시각화 | [smoking-health-analysis](https://github.com/Lunarian0928/smoking-health-analysis) |
 
 ---
